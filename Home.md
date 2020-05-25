@@ -2,7 +2,7 @@ GuessTheNumber is a currently standalone watchOS app that allows the user to gue
 
 ## Privacy
 
-GuessTheNumber only stores the absolutely necessary data, including the user’s settings in the app, and, if there is an unfinished game, the status of that specific game on the user’s device. Everything is stored locally, and no private information is collected nor sent online in any way.
+GuessTheNumber only stores the absolutely necessary data, including the user’s settings in the app, and, if there is an unfinished game, the status of that specific game on the user’s device. Everything is stored locally, and no private information is collected or sent online in any way.
 
 ## Support
 
