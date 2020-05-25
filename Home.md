@@ -1,5 +1,3 @@
-# GuessTheNumber
-
 GuessTheNumber is a currently standalone watchOS app that allows the user to guess numbers with the “AI” in the app, or randomize a number, color, or boolean value. The app takes advantage of the latest technologies including `SwiftUI`, `SF Symbols`, watchOS complications, and Siri watch face shortcut donation. GuessTheNumber has also been localized for English, Simplified Chinese, Traditional Chinese, Russian, and Japanese. 
 
 ## Privacy
