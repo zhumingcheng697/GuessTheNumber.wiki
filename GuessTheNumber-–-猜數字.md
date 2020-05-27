@@ -2,7 +2,7 @@ GuessTheNumber 是一款能夠讓用戶和 app 中的 「AI」 猜數字，或�
 
 ## 安裝
 
-在您 iPhone 的 App Store 上下載 [GuessTheNumber](https://apps.apple.com/cn/app/guessthenumber-by-mccoy-zhu/id1513747066) 並等待其加載到您的 Apple Watch 上，**或者**，在您 Apple Watch 的 App Store 上直接搜索並下載 GuessTheNumber。
+在您 iPhone 的 App Store 上下載 [GuessTheNumber](https://apps.apple.com/tw/app/guessthenumber-by-mccoy-zhu/id1513747066) 並等待其加載到您的 Apple Watch 上，**或者**，在您 Apple Watch 的 App Store 上直接搜索並下載 GuessTheNumber。
 
 ## 隱私
 
