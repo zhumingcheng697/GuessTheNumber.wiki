@@ -7,4 +7,3 @@ GuessTheNumber only stores the absolutely necessary data, including the user’s
 ## Support
 
 If there’s any issue with the app that you are having, or if you have any feature requests, feel free to contact me through [email](mailto:zhumingcheng697@icloud.com) and tell me what you liked and didn’t like.
-
