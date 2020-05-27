@@ -7,4 +7,3 @@ GuessTheNumber 仅在用户设备上储存为了正常使用 app 所必须的信
 ## 支持
 
 如果您在使用 GuessTheNumber 时遇到任何问题，或者有任何关于新功能的建议，欢迎通过 [Email](mailto:zhumingcheng697@icloud.com) 联系我并告诉我 GuessTheNumber 有什么你喜欢或者不喜欢的地方。
-
