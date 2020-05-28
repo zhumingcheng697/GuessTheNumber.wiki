@@ -2,11 +2,11 @@ GuessTheNumber — это приложение для watchOS, в котором
 
 ## Установка
 
-Загрузите [GuessTheNumber](https://apps.apple.com/ru/app/guessthenumber-by-mccoy-zhu/id1513747066) в App Store на Ваш iPhone and wait for it to be loaded onto your Apple Watch, **OR**, Search for and download GuessTheNumber directly on the App Store on your Apple Watch.
+Загрузите [GuessTheNumber](https://apps.apple.com/ru/app/guessthenumber-by-mccoy-zhu/id1513747066) в App Store на Вашем iPhone и дождитесь его загрузки на Вашем Apple Watch, **ИЛИ**, Найдите и загрузите GuessTheNumber прямо в App Store на Вашем Apple Watch.
 
 ## Конфиден­циальность
 
-GuessTheNumber only stores the absolutely necessary data, including the user’s settings in the app, and, if there is an unfinished game, the status of that specific game on the user’s device. Everything is stored locally, and no private information is collected or sent online in any way.
+GuessTheNumber только хранит абсолютно необходимые данные, включая настройки пользователя в приложении и статус последней игры, если она не закончилась, на устройстве пользователя. Всё хранится локально, и никакая личная информация не собирается и не отправляется онлайн.
 
 ## Поддержка
 
