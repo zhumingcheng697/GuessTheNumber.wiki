@@ -10,4 +10,4 @@ GuessTheNumber только хранит абсолютно необходимы
 
 ## Поддержка
 
-If there’s any issue with the app that you are having, or if you have any feature requests, feel free to contact me through [email](mailto:zhumingcheng697@icloud.com) and tell me what you liked and didn’t like.
+Если у Вас есть какие-либо проблемы с приложением или какие-либо запросы новой функции, свяжитесь со мной по [электронной почте](mailto:zhumingcheng697@icloud.com) и скажите, что Вам понравилось и не понравилось.
