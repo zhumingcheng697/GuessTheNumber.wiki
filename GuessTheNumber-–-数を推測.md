@@ -1,8 +1,8 @@
-GuessTheNumber is a currently standalone watchOS app that allows the user to guess numbers with the “AI” in the app, or randomize a number, color, or boolean value. The app takes advantage of the latest technologies including `SwiftUI`, `SF Symbols`, watchOS complications, and Siri watch face shortcut donation. GuessTheNumber has also been localized for English, Simplified Chinese, Traditional Chinese, Russian, and Japanese. 
+GuessTheNumberは今スタンドアロンのwatchOSアプリです。ユーザーはアプリ内の「AI」と数を推測し、数、色、およびブール値をランダム化できます。GuessTheNumberは、`SwiftUI` UIフレームワーク、`SF Symbols`シンボル、watchOSのコンプリケーション、Siriの文字盤のショートカットなど、最新のテクノロジーを使用しています。GuessTheNumberは、英語、簡体字中国語、繁体字中国語、ロシア語、および日本語にもローカライズされています。 
 
 ## インストール
 
-Download [GuessTheNumber](https://apps.apple.com/jp/app/guessthenumber-by-mccoy-zhu/id1513747066) on the App Store on your iPhone and wait for it to be loaded onto your Apple Watch, **OR**, Search for and download GuessTheNumber directly on the App Store on your Apple Watch.
+iPhoneのApp Storeで[GuessTheNumber](https://apps.apple.com/jp/app/guessthenumber-by-mccoy-zhu/id1513747066)をダウンロードして、Apple Watchにロードされるまで待つか、**または**、Apple WatchのApp Storeで直接GuessTheNumberを検索してダウンロードします。
 
 ## プライバシー
 
