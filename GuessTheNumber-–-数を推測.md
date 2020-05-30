@@ -6,8 +6,8 @@ iPhoneのApp Storeで[GuessTheNumber](https://apps.apple.com/jp/app/guessthenumb
 
 ## プライバシー
 
-GuessTheNumber only stores the absolutely necessary data, including the user’s settings in the app, and, if there is an unfinished game, the status of that specific game on the user’s device. Everything is stored locally, and no private information is collected or sent online in any way.
+GuessTheNumber は、アプリでのユーザーの設定や現在のゲームの進行状況など、アプリの通常の使用に必要な情報のみをユーザーのデバイスに保存します。すべての情報はローカルに保存され、個人情報が収集またはアップロードされることはありません。
 
 ## サポート
 
-If there’s any issue with the app that you are having, or if you have any feature requests, feel free to contact me through [email](mailto:zhumingcheng697@icloud.com) and tell me what you liked and didn’t like.
+使用しているアプリに問題がある場合、または機能のリクエストがある場合は、[メール](mailto:zhumingcheng697@icloud.com)で私に連絡して、好きな点と嫌いな点を教えてください。
