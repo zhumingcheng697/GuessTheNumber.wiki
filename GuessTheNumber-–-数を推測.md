@@ -1,4 +1,4 @@
-GuessTheNumberは今スタンドアロンのwatchOSアプリです。ユーザーはアプリ内の「AI」と数を推測し、数、色、およびブール値をランダム化できます。GuessTheNumberは、`SwiftUI` UIフレームワーク、`SF Symbols`シンボル、watchOSのコンプリケーション、Siriの文字盤のショートカットなど、最新のテクノロジーを使用しています。GuessTheNumberは、英語、簡体字中国語、繁体字中国語、ロシア語、および日本語にもローカライズされています。
+GuessTheNumberは今スタンドアロンのwatchOSアプリです。ユーザーはアプリ内の「AI」と数を推測し、数、色、およびブール値をランダム化できます。GuessTheNumberは、`SwiftUI` UIフレームワーク、`SF Symbols`シンボル、watchOSのコンプリケーション、Siriの文字盤のショートカットなど、最新のテクノロジーを使用しています。GuessTheNumberは、英語、簡体字中国語、繁体字中国語、日本語、およびロシア語にもローカライズされています。
 
 ## インストール
 
