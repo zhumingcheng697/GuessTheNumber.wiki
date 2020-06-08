@@ -1,4 +1,4 @@
-GuessTheNumber 是一款能够让用户和 app 中的 “AI” 猜数字，或者随机生成数字、颜色或者布尔值的 watchOS 软件。GuessTheNumber 使用了包括 `SwiftUI` UI 框架、`SF Symbols` 图标、watchOS 复杂功能、Siri 表盘快捷指令等最新技术及功能。GuessTheNumber 同时适配了英语、简体中文、繁体中文、俄语和日语。
+GuessTheNumber 是一款能够让用户和 app 中的 “AI” 猜数字，或者随机生成数字、颜色或者布尔值的 watchOS 软件。GuessTheNumber 使用了包括 `SwiftUI` UI 框架、`SF Symbols` 图标、watchOS 复杂功能、Siri 表盘快捷指令等最新技术及功能。GuessTheNumber 同时适配了英语、简体中文、繁体中文、日语和俄语。
 
 ## 安装
 
