@@ -2,7 +2,7 @@ GuessTheNumberは今スタンドアロンのwatchOSアプリです。ユーザ�
 
 ## インストール
 
-iPhoneのApp Storeで[GuessTheNumber](https://apps.apple.com/jp/app/guessthenumber-by-mccoy-zhu/id1513747066)をダウンロードして、Apple Watchにロードされるまで待つか、**または**、Apple WatchのApp Storeで直接GuessTheNumberを検索してダウンロードします。
+iPhoneのApp Storeで[GuessTheNumber](https://apps.apple.com/jp/app/id1513747066)をダウンロードして、Apple Watchにロードされるまで待つか、**または**、Apple WatchのApp Storeで直接GuessTheNumberを検索してダウンロードします。
 
 ## プライバシー
 
